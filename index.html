@@ -234,7 +234,7 @@
       grid-template-rows: 5% 10% 70%;
       width: 60%;
       height: 90%;
-      gap: 20px;
+      gap: 10px;
       top: 80px;
     
     }
@@ -261,9 +261,28 @@
     }
     
     .tv-grid {
-      margin-left: 1px;
+      padding-top: 38px;
+      margin-left: 48px;
       
     }
+    
+  
+    
+    .scroll {
+  width: 800px;
+  margin: 0 auto;           
+}
+
+.scroll summary {
+  cursor: pointer;         
+  list-style: none;         }
+
+.scroll-open {
+  background-image: url("scroll-open.png");
+  background-size: 100% 100%;  
+  padding: 80px 120px;    
+  color: #46260e;
+}
     
     
   </style>
@@ -354,11 +373,24 @@
         </h1>
       </div>
       <div class="tv-grid">
-        <img src="tv1.png" width="140%">
+        <img src="tv1.png" width="97%">
         
       </div>
     </div>
     </div>
+     <!-- AI-assisted: details/summary scroll dropdown. Tool: Claude. Prompt: "how would I create an interactive scroll that unfurls under the TV and show me how to implement it myself" -->
+    <details class="scroll">
+  <summary>
+    <img src="scroll-close.png" width="500" height="120" alt="Rolled scroll, click to open">
+  </summary>
+
+  <div class="scroll-open">
+    <p class="typefont">Your text about the videos goes here.</p>
+  </div>
+      
+</details>
+    <img src="border.png" width="100%">
+    
     
       </body>
 
