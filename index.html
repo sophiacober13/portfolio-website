@@ -332,6 +332,84 @@
   background-color: #C9A84C; 
   color: #46260e;
 }
+    
+    .graphic {
+      position: relative;
+    }
+
+    .graphic-text {
+      display: grid;
+      position: absolute;
+      grid-template-columns: 100%;
+      grid-template-rows: 5% 10% 70%;
+      width: 60%;
+      height: 90%;
+      gap: 0px;
+      top: 30px;
+     margin-left: 40%;
+    }
+
+
+
+
+    .graphic-num-grid .cinzel {
+      display: block;
+      color: white;
+      text-align: right;
+      font-size: 40px;
+      margin-right: 60px;
+    }
+
+    .graphic-grid .zapfino {
+
+      display: block;
+      font-size: 50px;
+      margin-right: 60px;
+      text-align: right;
+      line-height: 2.75em;
+
+      color: white;
+
+    }
+
+    .shelf-wrap {
+      margin-top: 30px;
+      margin-right: 48px;
+     position: relative;
+      width: 100%;
+    
+      gap: 5px;
+
+    }
+    
+    .shelf-grid {
+      position: absolute;
+      display: grid;
+       grid-template-columns: 100%;
+     grid-template-rows: 35% 32% 33%;
+      
+    }
+  
+    
+    .shelf1 {
+      
+      
+    }
+    
+    .shelf2 {
+      
+    }
+    .shelf3 {
+      
+    }
+
+    .graphic-grid .typefont {
+      font-size: 25px;
+      text-align: right;
+      margin-right: 20px;
+      line-height: 2.3em;
+    }
+    
   </style>
 
  
@@ -442,6 +520,42 @@
 
 
     <img src="border.png" width="100%">
+    
+    <div class="graphic">
+
+      <img src="graphic-background.png" width="100%">
+      <div class="graphic-text">
+        <div class="graphic-num-grid">
+          <h1 class="cinzel">
+            XII-XX-MMVII
+          </h1>
+
+        </div>
+        <div class="graphic-grid">
+          <h1 class="zapfino">
+            Graphic Design <br> <span class="typefont">Click on bookshelf to see projects </span>
+          </h1>
+        </div>
+
+        <div class="shelf-wrap">
+          <div class="shelf-grid">
+
+          <img src="bookshelf.png" width="97%">
+<div class="shelf1">
+  <img src="shelf1.png" width="100%">
+          </div>
+          
+        <div class="shelf2">
+          <img src="shelf2.png" width="100%">
+          </div>
+    
+   <div class="shelf3">
+     <img src="shelf3.png" width="100%">
+          </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
 <script>
     let slides = document.querySelectorAll(".slide");
