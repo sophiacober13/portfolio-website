@@ -50,7 +50,11 @@
 
     }
 
-    .nav {
+  nav {
+      position: sticky;
+      top: 0;
+   /* AI-assisted: z-index to keep nav on top, Claude */
+    z-index: 10;
       font-family: "itc-american-typewriter", serif;
       font-weight: 500;
       font-style: normal;
@@ -60,20 +64,20 @@
       align-items: center;
     }
 
-    .nav ul {
+    nav ul {
       list-style-type: none;
       margin: 10px;
       padding: 0;
       color: white;
     }
 
-    .nav li {
+    nav li {
       display: inline-block;
       padding-right: 40px;
 
     }
 
-    .nav img {
+    nav img {
       width: 150px;
       background-color: #46260e;
     }
@@ -394,28 +398,43 @@
   
     
     .shelf1 {
-      
+      border-radius: 15px;
       margin-top: -100px;
       margin-left: 100px;
        margin-right: 120px;
       margin-bottom: 105px;
     }
+ 
+    .shelf1:hover {
+      border: 5px solid #46260e;
+      border-radius: 15px;
+    }
     
     .shelf2 {
-       margin-top: -180px;
+     
+       margin-top: -100px;
       margin-left: 100px;
        margin-right: 120px;
-      margin-bottom: 145px;
+      margin-bottom: 165px;
       
     }
+    .shelf2:hover {
+      border: 5px solid #46260e;
+      border-radius: 15px;
+    }
     .shelf3 {
-       margin-top: -100px;
+   
+       margin-top: -160px;
       margin-left: 100px;
        margin-right: 120px;
       margin-bottom: -10px;
       
     }
 
+    .shelf3:hover {
+      border: 5px solid #46260e;
+      border-radius: 15px;
+    }
     .graphic-grid .typefont {
       font-size: 25px;
       text-align: right;
@@ -428,23 +447,23 @@
  
   <body>
 
-    <div class="nav">
+    <nav>
       <img src="logo.png">
       <ul>
-        <li>
+        <a href="#hero" color="white"><li>
           Home
-        </li>
-        <li>About
-        </li>
-        <li> Graphic Design </li>
-        <li> Videography</li>
-        <li> Contact </li>
-
+        </li> </a>
+         <a href="#about" color="white"><li>About
+           </li> </a>
+        <a href="#video" color="white"><li>Videography</li></a>
+        <a href="#graphic" color="white"> <li> Graphic Design</li></a>
+        <a href="#id" color="white"> <li> Contact </li>
+        </a>
       </ul>
 
-    </div>
+    </nav>
 
-    <div class="hero">
+    <div id="hero" class="hero">
       <img src="hero-background.png">
       <div class="hero-typewriter-type">
 
@@ -469,7 +488,7 @@
 
       </div>
 
-      <div class="about">
+      <div id="about" class="about">
         <img src="about-background.png" width="100%">
 
         <div class="about-text">
@@ -496,7 +515,7 @@
 
     <img src="border.png" width="100%">
 
-    <div class="video">
+    <div id="video" class="video">
 
       <img src="video-background.png" width="100%">
       <div class="video-text">
@@ -534,7 +553,7 @@
 
     <img src="border.png" width="100%">
     
-    <div class="graphic">
+    <div id="graphic" class="graphic">
 
       <img src="graphic-background.png" width="100%">
       <div class="graphic-text">
@@ -555,15 +574,16 @@
 
           <img src="bookshelf.png" width="97%">
 <div class="shelf1">
-  <img src="shelf1.png" width="100%">
+ <a href="#"> <img src="shelf1.png" width="100%"></a>
           </div>
           
         <div class="shelf2">
-          <img src="shelf2.png" width="100%">
+          <a href="#"> <img src="shelf2.png" width="100%"> </a>
           </div>
     
    <div class="shelf3">
-     <img src="shelf3.png" width="100%">
+     <a href="#">
+       <img src="shelf3.png" width="100%"> </a>
           </div>
           </div>
         </div>
