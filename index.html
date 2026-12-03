@@ -478,43 +478,36 @@ initial-scale=1.0">
     }
     /* Claude AI assisted with taking slide animation from TV and transfering it over to the bookshelf. I made all the position adjustments for captions, all grid layouts for shelf are done by me and how fast the animation should move with the transform selector*/
     
-
+.shelf-caption {
+  position: absolute;
+  top: 50%;
+  right: 100%;
+  margin-right: 15px;
+  width: 220px;
+  padding: 12px;
+  text-align: center;
+  color: #EDE5D0;
+  background: #46260e;
+  border-radius: 0px;
+  z-index: 5;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(20px, -50%);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
    .shelf-caption .typefont {
-  position: absolute;
-  top: 50%;
-  right: 100%;                              
-  width: 220px;
-  padding: 12px;
-  text-align: center;
+  display: block;
   font-family: "itc-american-typewriter", serif;
   font-size: 18px;
-  color: #EDE5D0;
-  background: rgba(70, 38, 14, 0.85);
-  border-radius: 10px;
-  z-index: 5;
-  opacity: 0;                       
-  pointer-events: none;
-  transform: translate(20px, -50%);  
-  transition: opacity 0.3s ease, transform 0.3s ease;
+  
 }
- .shelf-caption .zapfino {
-  position: absolute;
-  top: 50%;
-  right: 100%;                              
-  width: 220px;
-  padding: 12px;
-  text-align: center;
-  font-family: "itc-american-typewriter", serif;
+     .shelf-caption .zapfino {
+  display: block;
+  font-family: "zapfino", serif;
   font-size: 18px;
-  color: #EDE5D0;
-  background: rgba(70, 38, 14, 0.85);
-  border-radius: 10px;
-  z-index: 5;
-  opacity: 0;                       
-  pointer-events: none;
-  transform: translate(20px, -50%);  
-  transition: opacity 0.3s ease, transform 0.3s ease;
-}
+       line-height: 1.5em;
+    }
+  
 
 .shelf1:hover .shelf-caption,
 .shelf2:hover .shelf-caption,
@@ -723,9 +716,9 @@ margin-left: 250px;
         <!-- AI-assisted: TV slideshow (layout CSS and JavaScript arrows). Tool: Claude (Anthropic). Prompt: "make a slideshow of gifs in the TV screen with arrows that links to project pages". I wrote the TV structure and styling; Claude suggested the slide-switching code. -->
         <div class="tv-grid">
           <div class="tv-screen">
-            <a class="slide active" href="project-file.html"><img src="slide1.gif" width="100%" height="100%" alt="Beyond the Fight Muay Thai Title Card with opponets in a boxing ring"> <span class="slide-caption" class="zapfino">Beyond the Fight Documentary<br font-size="18px" class="typefont">Click to watch</span></a>
-            <a class="slide" href="#"><img src="slide2.gif" width="100%" height="100%" alt="Bag picked up with title card saying Gear up Game on"> <span class="slide-caption" class="zapfino">Highschool Athletic Promotion <br font-size="18px" class="typefont">Click to watch</span></a>
-            <a class="slide" href="#"><img src="slide3.gif" width="100%" height="100%" alt="Paint can swinging with the Title Card Not Alone"> <span class="slide-caption" class="zapfino">Not Alone Trailer<br font-size="18px" class="typefont">Click to watch</span></a>
+            <a class="slide active" href="project-file.html"><img src="slide1.gif" width="100%" height="100%" alt="Beyond the Fight Muay Thai Title Card with opponets in a boxing ring"> <span class="slide-caption" >Beyond the Fight Documentary<br font-size="18px" class="typefont">Click to watch</span></a>
+            <a class="slide" href="#"><img src="slide2.gif" width="100%" height="100%" alt="Bag picked up with title card saying Gear up Game on"> <span class="slide-caption" >Highschool Athletic Promotion <br font-size="18px" class="typefont">Click to watch</span></a>
+            <a class="slide" href="#"><img src="slide3.gif" width="100%" height="100%" alt="Paint can swinging with the Title Card Not Alone"> <span class="slide-caption" >Not Alone Trailer<br font-size="18px" class="typefont">Click to watch</span></a>
           </div>
 
           <img class="tv-frame" src="tv1.png" width="97%">
@@ -762,18 +755,36 @@ margin-left: 250px;
           <div class="shelf-grid">
 
           <img src="bookshelf.png" width="97%">
+            
 <div class="shelf1">
  <a href="#"> <img src="shelf1.png" width="100%">
-  <span class="shelf-caption">Personal Magazine Design<br font-size="18px">Click to view</span></a>
+   
+      <span class="shelf-caption">
+       
+       <span class="zapfino"> Magazine Design</span> <span font-size="18px"class="typefont">Click to view</span> 
+     </span>
+            
+  </a>
           </div>
           
         <div class="shelf2">
-          <a href="#"> <img src="shelf2.png" width="100%"><span class="shelf-caption">Mile End Effects- Branding and Website Redesign<br font-size="18px">Click to view</span> </a>
+          <a href="#"> <img src="shelf2.png" width="100%">
+            
+             <span class="shelf-caption">
+       
+       <span class="zapfino"> Branding and Website Redesign</span> <span font-size="18px"class="typefont">Click to view</span> 
+     </span>
+            
+         </a>
           </div>
     
    <div class="shelf3">
      <a href="#">
-       <img src="shelf3.png" width="100%"><span class="shelf-caption">Community Poster Series<br font-size="18px">Click to view</span> </a>
+       <img src="shelf3.png" width="100%">
+       <span class="shelf-caption">
+       
+       <span class="zapfino">Community Poster Series</span> <span font-size="18px"class="typefont">Click to view</span> 
+     </span></a>
           </div>
           </div>
         </div>
