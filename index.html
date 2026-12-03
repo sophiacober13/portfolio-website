@@ -19,6 +19,7 @@
       width: 1200px;
       margin-right: 120px;
       margin-left: 120px;
+      padding: 10px;
       background-color: black;
       font-size: 16px;
     }
@@ -79,17 +80,24 @@
       background-color: #46260e;
       align-items: center;
     }
-
+    nav a {
+      text-decoration: none;
+    }
     nav ul {
       list-style-type: none;
       margin: 10px;
       padding: 0;
       color: white;
+      width: 100%;
     }
 
     nav li {
       display: inline-block;
       padding-right: 40px;
+
+    }
+     nav #LinkedIn {
+     float: right;
 
     }
 
@@ -471,15 +479,43 @@
     .contact-text {
       position: absolute;
       display: grid;
+      height: 250px;
        grid-template-columns: 100%;
-     grid-template-rows: % % %;
-      height: %;
-      
-      
-    }
+     grid-template-rows: 70% 30%;
+      gap: 0px;
+      top: 60px;
+    margin-left: 30%;
+      width: 80%;
+          }
     .contact-grid {
+      display: block;
+      color: #46260e;
       
     }
+    .contact-grid  .zapfino  #one{
+      font-size: 55px;
+      line-height: 1em;
+    }
+    .contact-grid  .zapfino #two {
+      margin-left: 25%;
+      font-size: 55px;
+    line-height: 1em;}
+    
+     .contact-grid .typefont #three {
+      font-size: 20px;
+       margin-left: 45%;
+    }
+    .contact-grid .typefont #four a:link {
+      margin-left: 45%;
+      color: #46260e;
+    }
+     .contact-grid .typefont #four a:hover {
+      margin-left: 45%;
+      color: darkGoldenRod;
+    }
+   
+    
+    
   </style>
 
  
@@ -492,8 +528,11 @@
          <a href="#about"><li>About</li> </a>
         <a href="#video"><li>Videography</li></a>
         <a href="#graphic" color="white"> <li>Graphic Design</li></a>
-        <a href="#id" color="white"> <li>Contact</li>
+        <a href="#contact" color="white"> <li>Contact</li>
         </a>
+        <a href="https://www.linkedin.com/in/sophiacober1347/">
+        <li id="LinkedIn">LinkedIn
+          </li></a>
       </ul>
 
     </nav>
@@ -629,17 +668,24 @@
      <img src="border.png" width="100%">
     
     
-    <div class="contact">
+    <div id="contact" class="contact">
       <img src="contact-background.png" width="100%">
       <div class="contact-text">
         <div class="contact-grid">
+         <h1 class="zapfino">
+            <span id= "one"> "Curious to </span> <br> <span id="two"> work together?"</span>
+          </h1> 
+        </div>
+        <div class="contact-grid">
+           <h1 class="typefont">
+             <span id= "three"> Let's connect: </span> <br> <span id="four"> <a href="mailto:yourname@uwaterloo.ca">scober@uwaterloo.ca</a></span>
+          </h1> 
           
         </div>
         
       </div>
       
     </div>
-    
     
     
     
