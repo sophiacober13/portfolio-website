@@ -381,6 +381,14 @@ initial-scale=1.0">
   transform: translateY(100px);
   transition: opacity 0.3s ease, transform 0.3s ease;
 }
+    .slide-caption .zapfino {
+      display: block;
+  font-family: "zapfino", serif;
+  font-size: 20px;
+      margin-top: 15px;
+      margin-bottom: -10px;
+       line-height: 1em;
+    }
 
 .slide:hover .slide-caption {
   opacity: 1;
@@ -477,7 +485,22 @@ initial-scale=1.0">
 
     }
     /* Claude AI assisted with taking slide animation from TV and transfering it over to the bookshelf. I made all the position adjustments for captions, all grid layouts for shelf are done by me and how fast the animation should move with the transform selector*/
+  
+    .shelf-preview {
+      position: absolute;
+    margin-left: -500px;
+      top: 50px;
+      opacity: 0;
+      transform: translate(0,-50%);
+      width: 300px;
+      height: 400px;
+      background-color: red;
+      transition: opacity 1s ease, transform 1s ease;
+    } 
     
+    .shelf-preview img {
+      display: block;
+    }
 .shelf-caption {
   position: absolute;
   top: 50%;
@@ -509,11 +532,18 @@ initial-scale=1.0">
     }
   
 
-.shelf1:hover .shelf-caption,
+.shelf1:hover .shelf-caption, 
 .shelf2:hover .shelf-caption,
 .shelf3:hover .shelf-caption {
   opacity: 1;
   transform: translate(0, -50%);     
+}
+    
+.shelf1:hover .shelf-preview, 
+.shelf2:hover .shelf-preview,
+.shelf3:hover .shelf-preview {
+  opacity: 1;
+  transform: translate(0, 0);     
 }
   
 .shelf1 a, .shelf2 a, .shelf3 a {
@@ -521,7 +551,7 @@ initial-scale=1.0">
   position: relative;}
     
     .shelf1 {
-      position: relative;
+    
       border-radius: 15px;
       margin-top: -95px;
       margin-left: 109px;
@@ -538,7 +568,7 @@ initial-scale=1.0">
     }
     
     .shelf2 {
-     position: relative;
+     
        margin-top: -102px;
       margin-left: 108px;
        margin-right: 120px;
@@ -553,7 +583,7 @@ initial-scale=1.0">
      
     }
     .shelf3 {
-   position: relative;
+  
        margin-top: -165px;
       margin-left: 113px;
        margin-right: 120px;
@@ -716,9 +746,9 @@ margin-left: 250px;
         <!-- AI-assisted: TV slideshow (layout CSS and JavaScript arrows). Tool: Claude (Anthropic). Prompt: "make a slideshow of gifs in the TV screen with arrows that links to project pages". I wrote the TV structure and styling; Claude suggested the slide-switching code. -->
         <div class="tv-grid">
           <div class="tv-screen">
-            <a class="slide active" href="project-file.html"><img src="slide1.gif" width="100%" height="100%" alt="Beyond the Fight Muay Thai Title Card with opponets in a boxing ring"> <span class="slide-caption" >Beyond the Fight Documentary<br font-size="18px" class="typefont">Click to watch</span></a>
-            <a class="slide" href="#"><img src="slide2.gif" width="100%" height="100%" alt="Bag picked up with title card saying Gear up Game on"> <span class="slide-caption" >Highschool Athletic Promotion <br font-size="18px" class="typefont">Click to watch</span></a>
-            <a class="slide" href="#"><img src="slide3.gif" width="100%" height="100%" alt="Paint can swinging with the Title Card Not Alone"> <span class="slide-caption" >Not Alone Trailer<br font-size="18px" class="typefont">Click to watch</span></a>
+            <a class="slide active" href="muay-thai.html"><img src="slide1.gif" width="100%" height="100%" alt="Beyond the Fight Muay Thai Title Card with opponets in a boxing ring"> <span class="slide-caption" ><span class="zapfino">Beyond the Fight Documentary</span><br font-size="18px" class="typefont">Click to watch</span> </span> </a>
+            <a class="slide" href="athletic-promotion.html"><img src="slide2.gif" width="100%" height="100%" alt="Bag picked up with title card saying Gear up Game on"> <span class="slide-caption" ><span class="zapfino">Highschool Athletic Promotion</span> <br font-size="18px" class="typefont">Click to watch</span> </span></a>
+            <a class="slide" href="not-alone.html"><img src="slide3.gif" width="100%" height="100%" alt="Paint can swinging with the Title Card Not Alone"> <span class="slide-caption" > <span class="zapfino">Not Alone Trailer</span><br font-size="18px" class="typefont">Click to watch</span></span></a>
           </div>
 
           <img class="tv-frame" src="tv1.png" width="97%">
@@ -756,8 +786,9 @@ margin-left: 250px;
 
           <img src="bookshelf.png" width="97%">
             
+            
 <div class="shelf1">
- <a href="#"> <img src="shelf1.png" width="100%">
+ <a href="magazine.html"> <img src="shelf1.png" width="100%">
    
       <span class="shelf-caption">
        
@@ -765,10 +796,13 @@ margin-left: 250px;
      </span>
             
   </a>
+  <div class="shelf-preview">
+     <img src="" alt="Magazine here">
+   </div>
           </div>
           
         <div class="shelf2">
-          <a href="#"> <img src="shelf2.png" width="100%">
+          <a href="web-redesign.html"> <img src="shelf2.png" width="100%">
             
              <span class="shelf-caption">
        
@@ -776,15 +810,22 @@ margin-left: 250px;
      </span>
             
          </a>
+          <div class="shelf-preview">
+     <img src="" alt="Website here">
+   </div>
           </div>
     
    <div class="shelf3">
-     <a href="#">
+     <a href="hallway-posters.html">
        <img src="shelf3.png" width="100%">
+      
        <span class="shelf-caption">
        
        <span class="zapfino">Community Poster Series</span> <span font-size="18px"class="typefont">Click to view</span> 
      </span></a>
+     <div class="shelf-preview">
+     <img src="" alt="Magazine Poster">
+   </div>
           </div>
           </div>
         </div>
