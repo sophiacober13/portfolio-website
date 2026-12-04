@@ -1,16 +1,9 @@
-
-
-
-
-
 <!DOCTYPE html>
 <html lang="en-CA">
-  
+
   <head>
     <meta charset="UTF-8">
-    <meta
-name="viewport"
-content="width=device-width,
+    <meta name="viewport" content="width=device-width,
 initial-scale=1.0">
     <title>Sophia Cober - Sisyphean Perseverance</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,668 +14,691 @@ initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Beau+Rivage&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Sekuya&display=swap" rel="stylesheet">
-  
- 
-
-  <style>
-    
-    body {
-      width: 1200px;
-      margin: 0 auto;
-      padding: 10px;
-      background-color: black;
-      font-size: 16px;
-    }
-
-    .zapfino {
-      font-family: "Zapfino", serif;
-    }
-
-    .magazine {
-
-      font-family: "Sekuya", system-ui;
-      font-weight: 400;
-      font-style: normal;
-
-
-    }
-
-    .typefont {
-      font-family: "itc-american-typewriter", serif;
-      font-weight: 500;
-      font-style: normal;
-    }
-
-    .cinzel {
-      font-family: "Cinzel", serif;
-      font-optical-sizing: auto;
-      font-weight: 1;
-      font-style: normal;
-
-    }
-    a:visited {
-      color: white;
-    }
-    a:link {
-      color: white;
-    }
-     
-    a:hover {
-      color: darkGoldenRod;
-    }
-    a:active {
-      color: white;
-    }
-    
-    
-    
-    
-  nav {
-      position: sticky;
-      top: 0;
-   /* AI-assisted: z-index to keep nav on top, Claude */
-    z-index: 10;
-      font-family: "itc-american-typewriter", serif;
-      font-weight: 500;
-      font-style: normal;
-      width: 100%;
-      display: flex;
-      background-color: #46260e;
-      align-items: center;
-    }
-    nav a {
-      text-decoration: none;
-    }
-    nav ul {
-      list-style-type: none;
-      margin: 10px;
-      padding: 0;
-      color: white;
-      width: 100%;
-    }
-
-    nav li {
-      display: inline-block;
-      padding-right: 40px;
-
-    }
-     nav #LinkedIn {
-     float: right;
-
-    }
-
-    nav img {
-      width: 150px;
-      height: 100%;
-      background-color: #46260e;
-    }
 
 
 
-    .hero {
-      display: grid;
-      grid-template-columns: 100%;
-      grid-template-rows: 90% 10%;
-      width: 100%;
-      margin: 0 auto;
+    <style>
+      body {
+        background-color: black;
+        width: 1200px;
+        margin: 0 auto;
+        padding: 10px;
+        
+        font-size: 16px;
+      }
 
-      position: relative;
-    }
+      .zapfino {
+        font-family: "Zapfino", serif;
+      }
 
-    .hero img {
-      width: 1200px;
-      height: 742.5px;
+      .magazine {
 
-    }
-
-
-    .hero-typewriter-type {
-      display: grid;
-      position: absolute;
-      grid-template-columns: 100%;
-      width: 470px;
-      height: 300px;
-      margin-left: 215px;
+        font-family: "Sekuya", system-ui;
+        font-weight: 400;
+        font-style: normal;
 
 
-    }
+      }
 
-    .grid-typewriter {
-      position: relative;
-      font-family: sans-serif;
-      color: #46260e;
-      line-height: 2.5em;
-      margin-top: 110px;
-      font-size: 35px;
+      .typefont {
+        font-family: "itc-american-typewriter", serif;
+        font-weight: 500;
+        font-style: normal;
+      }
 
+      .cinzel {
+        font-family: "Cinzel", serif;
+        font-optical-sizing: auto;
+        font-weight: 1;
+        font-style: normal;
 
-    }
+      }
 
-    #hero-soph {
-      padding-left: 55px;
-
-
-
-    }
-
-    #hero-cober {
-      display: block;
-      margin-top: 20px;
-      padding-left: 170px;
-
-
-
-    }
-
-    .hero-beside-type {
-      display: grid;
-      margin-right: 0;
-      grid-template-columns: 100%;
-
-      position: absolute;
-    }
-
-    .hero-beside-grid {
-      color: #46260e;
-      line-height: 3.5em;
-      margin-top: 270px;
-
-    }
-
-    .hero-beside-grid .zapfino {
-      padding-left: 820px;
-      font-size: 50px;
-
-
-    }
-
-    .hero-beside-grid .magazine {
-      display: inline-block;
-      padding-left: 935px;
-      font-size: 58px;
-      height: 3px;
-      line-height: 0.85em;
-      transform: scaleY(1.75)
-    }
-
-    .hero-beside-grid .typefont {
-      padding-left: 870px;
-      line-height: 1.5em;
-      font-size: 90px;
-
-
-    }
-
-    .about {
-      position: relative;
-    }
-
-    .about-text {
-      display: grid;
-      position: absolute;
-      grid-template-columns: 100%;
-      grid-template-rows: 15% 75%;
-      width: 50%;
-      height: 90%;
-      margin-left: 50%;
-      gap: 80px;
-      top: 207px;
-
-    }
-
-   
-
-
-    .author-grid .cinzel {
-      display: block;
-      color: white;
-      text-align: right;
-      font-size: 50px;
-      margin-right: 60px;
-    }
-
-    .author-grid .zapfino {
-      display: block;
-      font-size: 72px;
-      margin-right: 60px;
-      text-align: right;
-
-      color: white;
-    }
-
-    .text-grid {
-     
-      height: 660px;
-      padding-left: 20px;
-      padding-right: 20px;
-      width: 510px;
-    }
-
-    .text-grid .typefont {
-      text-align: left;
-      font-size: 20px;
+      a:visited {
         color: white;
-    }
+      }
+
+      a:link {
+        color: white;
+      }
+
+      a:hover {
+        color: darkGoldenRod;
+      }
+
+      a:active {
+        color: white;
+      }
 
 
-    .video {
-      position: relative;
-    }
-
-    .video-text {
-      display: grid;
-      position: absolute;
-      grid-template-columns: 100%;
-      grid-template-rows: 5% 10% 70%;
-      width: 60%;
-      height: 90%;
-      gap: 0px;
-      top: 30px;
-
-    }
 
 
-    .border {
-      margin-top: -10px;
-      margin-bottom: -10px;
-    }
+      nav {
+        position: sticky;
+        top: 0;
+        /* AI-assisted: z-index to keep nav on top, Claude */
+        z-index: 10;
+        font-family: "itc-american-typewriter", serif;
+        font-weight: 500;
+        font-style: normal;
+        width: 100%;
+        display: flex;
+        background-color: #46260e;
+        align-items: center;
+      }
 
-    .video-num-grid .cinzel {
-      display: block;
-      color: white;
-      text-align: left;
-      font-size: 40px;
-      margin-left: 80px;
-    }
+      nav a {
+        text-decoration: none;
+      }
 
-    .video-grid .zapfino {
+      nav ul {
+        list-style-type: none;
+        margin: 10px;
+        padding: 0;
+        color: white;
+        width: 100%;
+      }
 
-      display: block;
-      font-size: 65px;
-      margin-left: 60px;
-      text-align: left;
-      line-height: 2.75em;
+      nav li {
+        display: inline-block;
+        padding-right: 40px;
 
-      color: white;
+      }
 
-    }
+      nav #LinkedIn {
+        float: right;
 
-    .tv-grid {
-      padding-top: 90px;
-      margin-left: 48px;
-      display: grid;
+      }
 
-    }
+      nav img {
+        width: 150px;
+        height: 100%;
+        background-color: #46260e;
+      }
 
-    .video-grid .typefont {
-      font-size: 25px;
-      margin-left: 157px;
-      line-height: 42em;
-    }
 
-    /*<!-- AI-assisted: TV slideshow (layout CSS and JavaScript arrows). Tool: Claude (Anthropic). Prompt: "make a slideshow of gifs in the TV screen with arrows that links to project pages". I wrote the TV structure and styling; Claude suggested the slide-switching code. -*/
-    
 
-    .tv-screen,
-    .tv-frame {
-      grid-area: 1 / 1;
-    }
+      .hero {
+        display: grid;
+        grid-template-columns: 100%;
+        grid-template-rows: 90% 10%;
+        width: 100%;
+        margin: 0 auto;
 
-    .tv-screen {
-      margin-left: 50px;
-      margin-top: 107px;
-      width: 430px;
-      height: 410px;
         position: relative;
-  z-index: 1;
-    }
+      }
 
-    .tv-frame {
-      pointer-events: none;
+      .hero img {
+        width: 1200px;
+        height: 742.5px;
+
+      }
+
+
+      .hero-typewriter-type {
+        display: grid;
+        position: absolute;
+        grid-template-columns: 100%;
+        width: 470px;
+        height: 300px;
+        margin-left: 215px;
+
+
+      }
+
+      .grid-typewriter {
         position: relative;
-  z-index: 2;
-    }
+        font-family: sans-serif;
+        color: #46260e;
+        line-height: 2.5em;
+        margin-top: 110px;
+        font-size: 35px;
 
-   
 
-    .slide {
-  display: none;             
-  position: relative;
-  overflow: hidden;
-  box-sizing: border-box;
-  border: 5px solid transparent;  
-  border-radius: 15px;
-}
+      }
 
-.slide.active {
-  display: block;
-  height: 100%;
-}
+      #hero-soph {
+        padding-left: 55px;
 
-.slide:hover {
-  border-color: #C9A84C;
-}
 
-.slide img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
 
-.slide-caption {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 30px;
-  padding: 15px;
-  text-align: center;
-  font-family: "itc-american-typewriter", serif;
-  font-size: 22px;
-  color: white;
-  background: rgba(70, 38, 14, 0.85);
-  opacity: 0;
-  transform: translateY(100px);
-  transition: opacity 0.3s ease, transform 0.3s ease;
-}
-    .slide-caption .zapfino {
-      display: block;
-  font-family: "zapfino", serif;
-  font-size: 20px;
-      margin-top: 15px;
-      margin-bottom: -10px;
-       line-height: 1em;
-    }
+      }
 
-.slide:hover .slide-caption {
-  opacity: 1;
-  transform: translateY(0);
-}
-    
-    .tv-arrows {
-     
-     grid-area: 1 / 1;     
-  text-align: right;
-  margin-top: 200px;  
-  margin-right: 25px;
+      #hero-cober {
+        display: block;
+        margin-top: 20px;
+        padding-left: 170px;
+
+
+
+      }
+
+      .hero-beside-type {
+        display: grid;
+        margin-right: 0;
+        grid-template-columns: 100%;
+
+        position: absolute;
+      }
+
+      .hero-beside-grid {
+        color: #46260e;
+        line-height: 3.5em;
+        margin-top: 270px;
+
+      }
+
+      .hero-beside-grid .zapfino {
+        padding-left: 820px;
+        font-size: 50px;
+
+
+      }
+
+      .hero-beside-grid .magazine {
+        display: inline-block;
+        padding-left: 935px;
+        font-size: 58px;
+        height: 3px;
+        line-height: 0.85em;
+        transform: scaleY(1.75)
+      }
+
+      .hero-beside-grid .typefont {
+        padding-left: 870px;
+        line-height: 1.5em;
+        font-size: 90px;
+
+
+      }
+
+      .about {
         position: relative;
-  z-index: 3;
-  pointer-events: none;
-    }
-    
-    .tv-arrows button {
-  background-color: #46260e;  
-  color: white;           
-  border: 2px solid #C9A84C; 
-  width: 50px;
-  height: 50px;
-  font-size: 35px;
-  border-radius: 50%;       
-  cursor: pointer;             
-  margin: 0 10px;  
+      }
+
+      .about-text {
+        display: grid;
+        position: absolute;
+        grid-template-columns: 100%;
+        grid-template-rows: 15% 75%;
+        width: 50%;
+        height: 90%;
+        margin-left: 50%;
+        gap: 80px;
+        top: 207px;
+
+      }
+
+
+
+
+      .author-grid .cinzel {
+        display: block;
+        color: white;
+        text-align: right;
+        font-size: 50px;
+        margin-right: 60px;
+      }
+
+      .author-grid .zapfino {
+        display: block;
+        font-size: 72px;
+        margin-right: 60px;
+        text-align: right;
+
+        color: white;
+      }
+
+      .text-grid {
+
+        height: 660px;
+        padding-left: 20px;
+        padding-right: 20px;
+        width: 510px;
+      }
+
+      .text-grid .typefont {
+        text-align: left;
+        font-size: 20px;
+        color: white;
+      }
+
+
+      .video {
+        position: relative;
+      }
+
+      .video-text {
+        display: grid;
+        position: absolute;
+        grid-template-columns: 100%;
+        grid-template-rows: 5% 10% 70%;
+        width: 60%;
+        height: 90%;
+        gap: 0px;
+        top: 30px;
+
+      }
+
+
+      .border {
+        margin-top: -10px;
+        margin-bottom: -10px;
+      }
+
+      .video-num-grid .cinzel {
+        display: block;
+        color: white;
+        text-align: left;
+        font-size: 40px;
+        margin-left: 80px;
+      }
+
+      .video-grid .zapfino {
+
+        display: block;
+        font-size: 65px;
+        margin-left: 60px;
+        text-align: left;
+        line-height: 2.75em;
+
+        color: white;
+
+      }
+
+      .tv-grid {
+        padding-top: 90px;
+        margin-left: 48px;
+        display: grid;
+
+      }
+
+      .video-grid .typefont {
+        font-size: 25px;
+        margin-left: 157px;
+        line-height: 42em;
+      }
+
+      /*<!-- AI-assisted: TV slideshow (layout CSS and JavaScript arrows). Tool: Claude (Anthropic). Prompt: "make a slideshow of gifs in the TV screen with arrows that links to project pages". I wrote the TV structure and styling; Claude suggested the slide-switching code. -*/
+
+
+      .tv-screen,
+      .tv-frame {
+        grid-area: 1 / 1;
+      }
+
+      .tv-screen {
+        margin-left: 50px;
+        margin-top: 107px;
+        width: 430px;
+        height: 410px;
+        position: relative;
+        z-index: 1;
+      }
+
+      .tv-frame {
+        pointer-events: none;
+        position: relative;
+        z-index: 2;
+      }
+
+
+
+      .slide {
+        display: none;
+        position: relative;
+        overflow: hidden;
+        box-sizing: border-box;
+        border: 5px solid transparent;
+        border-radius: 15px;
+      }
+
+      .slide.active {
+        display: block;
+        height: 100%;
+      }
+
+      .slide:hover {
+        border-color: #C9A84C;
+      }
+
+      .slide img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .slide-caption {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 30px;
+        padding: 15px;
+        text-align: center;
+        font-family: "itc-american-typewriter", serif;
+        font-size: 22px;
+        color: white;
+        background: rgba(70, 38, 14, 0.85);
+        opacity: 0;
+        transform: translateY(100px);
+        transition: opacity 0.3s ease, transform 0.3s ease;
+      }
+
+      .slide-caption .cinzel {
+        display: block;
+        font-family: "cinzel", serif;
+        font-size: 25px;
+        margin-top: 15px;
+        margin-bottom: -10px;
+        line-height: 1em;
+      }
+
+      .slide:hover .slide-caption {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .tv-arrows {
+
+        grid-area: 1 / 1;
+        text-align: right;
+        margin-top: 200px;
+        margin-right: 25px;
+        position: relative;
+        z-index: 3;
+        pointer-events: none;
+      }
+
+      .tv-arrows button {
+        background-color: #46260e;
+        color: white;
+        border: 2px solid #C9A84C;
+        width: 50px;
+        height: 50px;
+        font-size: 35px;
+        border-radius: 50%;
+        cursor: pointer;
+        margin: 0 10px;
         pointer-events: auto;
-}
+      }
 
-.tv-arrows button:hover {
-  background-color: #C9A84C; 
-  color: #46260e;
-}
-   
-    
-    /* The here after is Sophia Cobers personal work without AI :)*/
-    .graphic {
-      position: relative;
-    }
-
-    .graphic-text {
-      display: grid;
-      position: absolute;
-      grid-template-columns: 100%;
-      grid-template-rows: 5% 10% 70%;
-      width: 60%;
-      height: 90%;
-      gap: 0px;
-      top: 30px;
-     margin-left: 40%;
-    }
+      .tv-arrows button:hover {
+        background-color: #C9A84C;
+        color: #46260e;
+      }
 
 
+      /* The here after is Sophia Cobers personal work without AI :)*/
+      .graphic {
+        position: relative;
+      }
+
+      .graphic-text {
+        display: grid;
+        position: absolute;
+        grid-template-columns: 100%;
+        grid-template-rows: 5% 10% 70%;
+        width: 60%;
+        height: 90%;
+        gap: 0px;
+        top: 30px;
+        margin-left: 40%;
+      }
 
 
-    .graphic-num-grid .cinzel {
-      display: block;
-      color: white;
-      text-align: right;
-      font-size: 40px;
-      margin-right: 60px;
-    }
 
-    .graphic-grid .zapfino {
 
-      display: block;
-      font-size: 50px;
-      margin-right: 60px;
-      text-align: right;
-      line-height: 2.75em;
+      .graphic-num-grid .cinzel {
+        display: block;
+        color: white;
+        text-align: right;
+        font-size: 40px;
+        margin-right: 60px;
+      }
 
-      color: white;
+      .graphic-grid .zapfino {
 
-    }
+        display: block;
+        font-size: 50px;
+        margin-right: 60px;
+        text-align: right;
+        line-height: 2.75em;
 
-    .shelf-wrap {
-      margin-top: 20px;
-      margin-right: 48px;
-     position: relative;
-      width: 100%;
-    
+        color: white;
+
+      }
+
+      .shelf-wrap {
+        margin-top: 20px;
+        margin-right: 48px;
+        position: relative;
+        width: 100%;
+
+
+      }
+
+      .shelf-grid {
+        position: absolute;
+        display: grid;
+        grid-template-columns: 100%;
+        grid-template-rows: 35% 32% 33%;
+        height: 100%;
+
+        gap: 5px;
+
+      }
+
+      /* Claude AI assisted with taking caption animation from TV and transfering it over to the bookshelf. I made all the position adjustments for captions, all grid layouts for shelf are done by me and how fast the animation should move with the transform selector*/
+
+      .shelf-preview {
+        position: absolute;
+        margin-left: -500px;
+        top: 50px;
+        opacity: 0;
+        transform: translate(0, -50%);
+        width: 300px;
+        height: 400px;
+        transition: opacity 1s ease, transform 1s ease;
+        pointer-events: none;
+      }
+
+      .shelf-preview img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      .shelf-caption {
+        position: absolute;
+        top: 50%;
+        right: 100%;
+        margin-right: 15px;
+        width: 220px;
+        padding: 12px;
+        text-align: center;
+        color: white;
+        background: #46260e;
+        border-radius: 0px;
+        z-index: 5;
+        opacity: 0;
+        pointer-events: none;
+        transform: translate(20px, -50%);
+        transition: opacity 0.3s ease, transform 0.3s ease;
+      }
+
+      .shelf-caption .typefont {
+        display: block;
+        font-family: "itc-american-typewriter", serif;
+        font-size: 18px;
+
+      }
+
+      .shelf-caption .cinzel {
+        display: block;
+        font-family: "cinzel", serif;
+        font-size: 18px;
+        line-height: 1.5em;
+      }
+
+
+      .shelf1:hover .shelf-caption,
+      .shelf2:hover .shelf-caption,
+      .shelf3:hover .shelf-caption {
+        opacity: 1;
+        transform: translate(0, -50%);
+      }
+
+      .shelf1:hover .shelf-preview,
+      .shelf2:hover .shelf-preview,
+      .shelf3:hover .shelf-preview {
+        opacity: 1;
+        transform: translate(0, 0);
+      }
+
+      .shelf1 a,
+      .shelf2 a,
+      .shelf3 a {
+        display: block;
+        position: relative;
+      }
+
+      .shelf1 {
+
+        border-radius: 15px;
+        margin-top: -95px;
+        margin-left: 109px;
+        margin-right: 120px;
+        margin-bottom: 105px;
+        width: 67%;
+
+
+      }
+
+      .shelf1:hover {
+        border: 5px solid #46260e;
+        border-radius: 15px;
+      }
+
+      .shelf2 {
+
+        margin-top: -102px;
+        margin-left: 108px;
+        margin-right: 120px;
+        margin-bottom: 165px;
+        width: 67%;
+
+      }
+
+      .shelf2:hover {
+
+        border: 5px solid #46260e;
+        border-radius: 15px;
+
+      }
+
+      .shelf3 {
+
+        margin-top: -165px;
+        margin-left: 113px;
+        margin-right: 120px;
+        margin-bottom: -10px;
+        width: 65%;
+
+      }
+
+      .shelf3:hover {
+        border: 5px solid #46260e;
+        border-radius: 15px;
+      }
+
+      .graphic-grid .typefont {
+        font-size: 25px;
+        display: block;
+        text-align: right;
+        margin-right: 20px;
+        padding-top: 740px;
+        line-height: 1.5em;
+      }
+
+      .contact {
+        position: relative;
+
+      }
+
+      .contact-text {
+        position: absolute;
+        display: grid;
+        height: 250px;
+        grid-template-columns: 100%;
+        grid-template-rows: 70% 30%;
+        gap: 0px;
+        top: 70px;
+        margin-left: 30%;
+        width: 80%;
+      }
+
+      .contact-grid {
+        display: block;
+        color: #46260e;
+
+      }
+
+      .contact-grid .zapfino {
+        font-size: 34px;
+        line-height: 0em;
+        text-align: left;
+        margin-top: 150px;
+
+        margin-right: 0px;
+        margin-left: 250px;
+        width: auto;
+
+
+      }
+
+
+      .contact-grid .typefont #three {
+        font-size: 20px;
+        margin-left: 45%;
+      }
+
+      .contact-grid .typefont #four a:link {
+        margin-left: 45%;
+        color: #46260e;
+      }
+
+      .contact-grid .typefont #four a:hover {
+        margin-left: 45%;
+        color: darkGoldenRod;
+      }
+
+      footer {
+        background-color: #46260e;
+        color: white;
+        text-align: center;
+        margin-top: -10px;
+        padding: 10px;
+      }
       
-    }
-    
-    .shelf-grid {
-      position: absolute;
-      display: grid;
-       grid-template-columns: 100%;
-     grid-template-rows: 35% 32% 33%;
-      height: 100%;
+      
+    </style>
+  </head>
 
-      gap: 5px;
-
-    }
-    /* Claude AI assisted with taking caption animation from TV and transfering it over to the bookshelf. I made all the position adjustments for captions, all grid layouts for shelf are done by me and how fast the animation should move with the transform selector*/
-  
-    .shelf-preview {
-      position: absolute;
-    margin-left: -500px;
-      top: 50px;
-      opacity: 0;
-      transform: translate(0,-50%);
-      width: 300px;
-      height: 400px;
-      transition: opacity 1s ease, transform 1s ease;
-      pointer-events: none;
-    } 
-    
-    .shelf-preview img {
-      display: block;
-      width: 100%;
-      height: auto;
-    }
-.shelf-caption {
-  position: absolute;
-  top: 50%;
-  right: 100%;
-  margin-right: 15px;
-  width: 220px;
-  padding: 12px;
-  text-align: center;
-  color: white;
-  background: #46260e;
-  border-radius: 0px;
-  z-index: 5;
-  opacity: 0;
-  pointer-events: none;
-  transform: translate(20px, -50%);
-  transition: opacity 0.3s ease, transform 0.3s ease;
-}
-   .shelf-caption .typefont {
-  display: block;
-  font-family: "itc-american-typewriter", serif;
-  font-size: 18px;
-  
-}
-     .shelf-caption .zapfino {
-  display: block;
-  font-family: "zapfino", serif;
-  font-size: 18px;
-       line-height: 1.5em;
-    }
-  
-
-.shelf1:hover .shelf-caption, 
-.shelf2:hover .shelf-caption,
-.shelf3:hover .shelf-caption {
-  opacity: 1;
-  transform: translate(0, -50%);     
-}
-    
-.shelf1:hover .shelf-preview, 
-.shelf2:hover .shelf-preview,
-.shelf3:hover .shelf-preview {
-  opacity: 1;
-  transform: translate(0, 0);     
-}
-  
-.shelf1 a, .shelf2 a, .shelf3 a {
-  display: block;
-  position: relative;}
-    
-    .shelf1 {
-    
-      border-radius: 15px;
-      margin-top: -95px;
-      margin-left: 109px;
-       margin-right: 120px;
-      margin-bottom: 105px;
-      width: 67%;
-      
-      
-    }
- 
-    .shelf1:hover {
-      border: 5px solid #46260e;
-      border-radius: 15px;
-    }
-    
-    .shelf2 {
-     
-       margin-top: -102px;
-      margin-left: 108px;
-       margin-right: 120px;
-      margin-bottom: 165px;
-      width: 67%;
-      
-    }
-    .shelf2:hover {
-      
-      border: 5px solid #46260e;
-      border-radius: 15px;
-     
-    }
-    .shelf3 {
-  
-       margin-top: -165px;
-      margin-left: 113px;
-       margin-right: 120px;
-      margin-bottom: -10px;
-       width: 65%;
-      
-    }
-
-    .shelf3:hover {
-      border: 5px solid #46260e;
-      border-radius: 15px;
-    }
-    .graphic-grid .typefont {
-      font-size: 25px;
-      display: block;
-      text-align: right;
-      margin-right: 20px;
-      padding-top: 740px;
-      line-height: 1.5em;
-    }
-    
-    .contact {
-      position: relative;
-      
-    }
-    .contact-text {
-      position: absolute;
-      display: grid;
-      height: 250px;
-       grid-template-columns: 100%;
-     grid-template-rows: 70% 30%;
-      gap: 0px;
-      top: 70px;
-    margin-left: 30%;
-      width: 80%;
-          }
-    .contact-grid {
-      display: block;
-      color: #46260e;
-      
-    }
-    .contact-grid  .zapfino {
-      font-size: 34px;
-      line-height: 0em;
-      text-align: left;
-      margin-top: 150px;
-      
-      margin-right: 0px;
-margin-left: 250px;
-      width: auto;
-      
-     
-    }
-   
-    
-     .contact-grid .typefont #three {
-      font-size: 20px;
-       margin-left: 45%;
-    }
-    .contact-grid .typefont #four a:link {
-      margin-left: 45%;
-      color: #46260e;
-    }
-     .contact-grid .typefont #four a:hover {
-      margin-left: 45%;
-      color: darkGoldenRod;
-    }
-   
-    footer {
-      background-color: #46260e;
-      color: white;
-      text-align: center;
-      margin-top:-10px;
-      padding: 10px;
-    }
-    
-  </style>
-</head>
- 
   <body>
 
     <nav>
       <a href="#hero"> <img src="logo.png" alt="white linework crow inside of the letter S"></a>
       <ul>
-        <li><a href="#hero">Home</a></li> 
-        <li> <a href="#about">About</a></li> 
-       <li> <a href="#video">Videography</a></li>
+        <li><a href="#hero">Home</a></li>
+        <li> <a href="#about">About</a></li>
+        <li> <a href="#video">Videography</a></li>
         <li> <a href="#graphic" color="white">Graphic Design</a></li>
-         <li><a href="#contact" color="white">Contact</a></li>
-        
-        
+        <li><a href="#contact" color="white">Contact</a></li>
+
+
         <li id="LinkedIn"><a href="https://www.linkedin.com/in/sophiacober1347/">LinkedIn
-        </a></li>
+          </a></li>
       </ul>
 
     </nav>
@@ -729,13 +745,13 @@ margin-left: 250px;
 
           <div class="text-grid">
             <p class="typefont">
-              I am a Canadian <strong>graphic </strong>and <strong>brand designer </strong> and <strong>film </strong> and <strong>content creator</strong>. My work reflects my continuous battle with <strong> perfectionism</strong>  and <strong>perseverance</strong>. I strive to reach illumination and bring the past back in correlation with the <strong>present</strong>.
+              I am a Canadian <strong>graphic </strong>and <strong>brand designer </strong> and <strong>film </strong> and <strong>content creator</strong>. My work reflects my continuous battle with <strong> perfectionism</strong> and <strong>perseverance</strong>. I strive to reach illumination and bring the past back in correlation with the <strong>present</strong>.
             </p>
-            
+
             <p class="typefont">
-             I make a variety of videos, but I'm most intrigued by the combination of music and editing. I'm drawn to the moment a clip lines up with a beat and sends shivers down your spine. My passion projects are short films, usually mockumentaries or skits, and I've loved getting into thrillers through sound design and picture editing. I love being behind the camera and piecing clips together to capture an audience's attention.
+              I make a variety of videos, but I'm most intrigued by the combination of music and editing. I'm drawn to the moment a clip lines up with a beat and sends shivers down your spine. My passion projects are short films, usually mockumentaries or skits, and I've loved getting into thrillers through sound design and picture editing. I love being behind the camera and piecing clips together to capture an audience's attention.
             </p>
-            <p class="typefont"> 
+            <p class="typefont">
               My graphic design is based on feelings and hidden stories. In my redesign of the Mile End Effects website, I took the soul of the company and showed it through bold vintage colours and curving roads. Outside of class, my personal projects, including branding for my own eventual company, draw on inspiration from ancient Greece. As a Classics minor, I want to combine my love of design and history into a unique and special mark for myself.
             </p>
             <!--About-->
@@ -748,7 +764,7 @@ margin-left: 250px;
 
     <div id="video" class="video">
 
-      <img src="video-background.png" alt="crow silhouette in a tree in a brown background" width="100%"height="auto">
+      <img src="video-background.png" alt="crow silhouette in a tree in a brown background" width="100%" height="auto">
       <div class="video-text">
         <div class="video-num-grid">
           <h1 class="cinzel">
@@ -765,9 +781,9 @@ margin-left: 250px;
         <!-- AI-assisted: TV slideshow (layout CSS and JavaScript arrows). Tool: Claude (Anthropic). Prompt: "make a slideshow of gifs in the TV screen with arrows that links to project pages". I wrote the TV structure and styling; Claude suggested the slide-switching code. -->
         <div class="tv-grid">
           <div class="tv-screen">
-            <a class="slide active" href="muay-thai.html"><img src="slide1.gif" width="100%" height="100%" alt="Beyond the Fight Muay Thai Title Card with opponets in a boxing ring"> <span class="slide-caption" ><span class="zapfino">Beyond the Fight Documentary</span><br font-size="18px" class="typefont">Click to watch</span> </span> </a>
-            <a class="slide" href="athletic-promotion.html"><img src="slide2.gif" width="100%" height="100%" alt="Bag picked up with title card saying Gear up Game on"> <span class="slide-caption" ><span class="zapfino">Highschool Athletic Promotion</span> <br font-size="18px" class="typefont">Click to watch</span> </span></a>
-            <a class="slide" href="not-alone.html"><img src="slide3.gif" width="100%" height="100%" alt="Paint can swinging with the Title Card Not Alone"> <span class="slide-caption" > <span class="zapfino">Not Alone Trailer</span><br font-size="18px" class="typefont">Click to watch</span></span></a>
+            <a class="slide active" href="muay-thai.html"><img src="slide1.gif" width="100%" height="100%" alt="Beyond the Fight Muay Thai Title Card with opponets in a boxing ring"> <span class="slide-caption"><span class="cinzel">Beyond the Fight Documentary</span><br font-size="18px" class="typefont">Click to watch</span> </span> </a>
+            <a class="slide" href="athletic-promotion.html"><img src="slide2.gif" width="100%" height="100%" alt="Bag picked up with title card saying Gear up Game on"> <span class="slide-caption"><span class="cinzel">Highschool Athletic Promotion</span> <br font-size="18px" class="typefont">Click to watch</span> </span></a>
+            <a class="slide" href="not-alone.html"><img src="slide3.gif" width="100%" height="100%" alt="Paint can swinging with the Title Card Not Alone"> <span class="slide-caption"> <span class="cinzel">Not Alone Trailer</span><br font-size="18px" class="typefont">Click to watch</span></span></a>
           </div>
 
           <img class="tv-frame" alt="old-fashioned bunny ear tv console vectorized" src="tv1.png" width="97%" height="auto">
@@ -783,7 +799,7 @@ margin-left: 250px;
 
 
     <img class="border" src="border.png" alt="brown linocut style iris and lily of the valleys on a brown background" width="100%" height="auto">
-    
+
     <div id="graphic" class="graphic">
 
       <img src="graphic-background.png" alt="ducks sitting on the water with a brown overlay and background" width="100%" height="auto">
@@ -803,104 +819,105 @@ margin-left: 250px;
         <div class="shelf-wrap">
           <div class="shelf-grid">
 
-          <img src="bookshelf.png" alt="vectorized bookshelf" width="97%" height="auto">
-            
-            
-<div class="shelf1">
- <a href="magazine.html"> <img src="shelf1.png" alt="partial cover of magazine design" width="100%" height="auto">
-   
-      <span class="shelf-caption">
-       
-       <span class="zapfino"> Magazine Design</span> <span font-size="18px"class="typefont">Click to view</span> 
-     </span>
-            
-  </a>
-  <div class="shelf-preview">
-     <img src="shelf1-cover.jpg" alt="full magazine cover">
-   </div>
-          </div>
-          
-        <div class="shelf2">
-          <a href="web-redesign.html"> <img src="shelf2.png" alt="resdeign screenshot" width="100%"  height="auto">
-            
-             <span class="shelf-caption">
-       
-       <span class="zapfino"> Branding and Website Redesign</span> <span font-size="18px"class="typefont">Click to view</span> 
-     </span>
-            
-         </a>
-          <div class="shelf-preview">
-     <img src="shelf2-cover.jpg" alt="website front page screenshot" height="auto">
-   </div>
-          </div>
-    
-   <div class="shelf3">
-     <a href="hallway-posters.html">
-       <img src="shelf3.png" alt="poster screenshot" width="100%"  height="auto">
-      
-       <span class="shelf-caption">
-       
-       <span class="zapfino">Community Poster Series</span> <span font-size="18px"class="typefont">Click to view</span> 
-     </span></a>
-     <div class="shelf-preview">
-     <img src="shelf3-cover.jpg" alt="community poster">
-   </div>
-          </div>
+            <img src="bookshelf.png" alt="vectorized bookshelf" width="97%" height="auto">
+
+
+            <div class="shelf1">
+              <a href="magazine.html"> <img src="shelf1.png" alt="partial cover of magazine design" width="100%" height="auto">
+
+                <span class="shelf-caption">
+
+                  <span class="cinzel"> Magazine Design</span> <span font-size="18px" class="typefont">Click to view</span>
+                </span>
+
+              </a>
+              <div class="shelf-preview">
+                <img src="shelf1-cover.jpg" alt="full magazine cover">
+              </div>
+            </div>
+
+            <div class="shelf2">
+              <a href="web-redesign.html"> <img src="shelf2.png" alt="resdeign screenshot" width="100%" height="auto">
+
+                <span class="shelf-caption">
+
+                  <span class="cinzel"> Branding and Website Redesign</span> <span font-size="18px" class="typefont">Click to view</span>
+                </span>
+
+              </a>
+              <div class="shelf-preview">
+                <img src="shelf2-cover.jpg" alt="website front page screenshot" height="auto">
+              </div>
+            </div>
+
+            <div class="shelf3">
+              <a href="hallway-posters.html">
+                <img src="shelf3.png" alt="poster screenshot" width="100%" height="auto">
+
+                <span class="shelf-caption">
+
+                  <span class="cinzel">Community Poster Series</span> <span font-size="18px" class="typefont">Click to view</span>
+                </span></a>
+              <div class="shelf-preview">
+                <img src="shelf3-cover.jpg" alt="community poster">
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </div>
-    
-    
-     <img class="border" src="border.png" alt="brown linocut style iris and lily of the valleys on a brown background" width="100%"  height="auto">
-    
-    
+
+
+    <img class="border" src="border.png" alt="brown linocut style iris and lily of the valleys on a brown background" width="100%" height="auto">
+
+
     <div id="contact" class="contact">
-      <img src="contact-background.png" alt="antique phone with top on ground attached to base with cord on a paper background" width="100%"  height="auto">
+      <img src="contact-background.png" alt="antique phone with top on ground attached to base with cord on a paper background" width="100%" height="auto">
       <div class="contact-text">
         <div class="contact-grid">
-         <h1 class="zapfino" id="one">
+          <h1 class="zapfino" id="one">
             "Curious to work together?"
-          
-           
+
+
           </h1>
         </div>
         <div class="contact-grid">
-           <h1 class="typefont">
-             <span id= "three"> Let's connect: </span> <br> <span id="four"> <a href="mailto:scober@uwaterloo.ca">scober@uwaterloo.ca</a></span>
-          </h1> 
-          
+          <h1 class="typefont">
+            <span id="three"> Let's connect: </span> <br> <span id="four"> <a href="mailto:scober@uwaterloo.ca">scober@uwaterloo.ca</a></span>
+          </h1>
+
         </div>
-        
+
       </div>
-      
+
     </div>
-    
-<footer>
-  
-  <h6>
-    ©2026 Sophia Cober. All rights reserved.
-  </h6></footer>
-    
-    
 
-<script>
-    let slides = document.querySelectorAll(".slide");
-    let current = 0;
+    <footer>
 
-    function showSlide (n) {
-      slides[current].classList.remove("active");
-      current = (n + slides.length) % slides.length;
-      slides[current].classList.add("active");
-    }
+      <h6>
+        ©2026 Sophia Cober. All rights reserved.
+      </h6>
+    </footer>
 
-    document.getElementById("tv-prev").addEventListener("click", function () {
-      showSlide(current - 1);
-    });
-    document.getElementById("tv-next").addEventListener("click", function () {
-      showSlide(current + 1);
-    });
-  </script>
+
+
+    <script>
+      let slides = document.querySelectorAll(".slide");
+      let current = 0;
+
+      function showSlide (n) {
+        slides[current].classList.remove("active");
+        current = (n + slides.length) % slides.length;
+        slides[current].classList.add("active");
+      }
+
+      document.getElementById("tv-prev").addEventListener("click", function () {
+        showSlide(current - 1);
+      });
+      document.getElementById("tv-next").addEventListener("click", function () {
+        showSlide(current + 1);
+      });
+    </script>
   </body>
 
 
