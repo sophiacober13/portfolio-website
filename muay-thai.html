@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="eng-CA">
+<html lang="en-CA">
   <head>
     <meta charset="UTF-8">
     <meta
@@ -21,7 +21,7 @@ initial-scale=1.0">
     body {
       width: 1200px;
       margin: 0 auto;
-      padding: 10px;
+    
       background-color: black;
       font-size: 16px;
     }
@@ -56,14 +56,14 @@ initial-scale=1.0">
       color:white;
     }
     a:link {
-      color:white;
+      color: white;
     }
      
     a:hover {
       color: darkGoldenRod;
     }
     a:active {
-      color:white;
+      color: white;
     }
     
     
@@ -108,10 +108,47 @@ initial-scale=1.0">
       background-color: #46260e;
     }
     
-    .background img {
+    .background {
       position: relative;
-     margin-top: -10px;
-       margin-left: -10px;
+    
+      
+    }
+    
+    .background-container {
+      top: 0;
+      left: 100px;
+      right: 100px;
+      position: absolute;
+     display: grid;
+      height: 1300;
+      grid-template-columns: 100%; 
+        grid-template-rows: 25% 40% 35%;
+    }
+    .background-grid {
+      margin: 100px;
+      
+    }
+   .background-text {
+     padding-right: 100px;
+     padding-left: 100px;
+     padding-top: 40px;
+     text-align: center;
+    font-size: 77px;
+     color: white;
+     
+      
+    }
+    .background-text .zapfino {
+      
+    }
+    
+    
+    
+    .background-video-frame {
+       background-color: yellow;
+    }
+    .background-description-frame {
+       background-color: blue;
       
     }
     
@@ -136,9 +173,25 @@ initial-scale=1.0">
     </nav>
      
      <div class="background">
-       <img src="muay-thai-background.png" alt="swans on a brown background with a linecut flower" width="100%" height:"auto">
-     </div>
-       
+       <img src="muay-thai-background.png" alt="swans on a brown background with a linecut flower" width="100%" height="auto">
+       <div class="background-container">
+         
+         <div class="background-text">
+         <span class="zapfino">Beyond the Fight</span>
+           
+         </div>
+          <div class="background-video-frame">
+            
+            
+         </div>
+              
+         <div class="background-description-frame">
+         
+           
+         </div>
+       </div>
+    
+        </div>  
      
   </body>
 </html>
