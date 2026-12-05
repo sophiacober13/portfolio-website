@@ -102,6 +102,7 @@ initial-scale=1.0">
       nav li {
         display: inline-block;
         padding-right: 40px;
+        font-size: 20px;
 
       }
 
@@ -218,6 +219,7 @@ initial-scale=1.0">
 
       .about-text {
         display: grid;
+        
         position: absolute;
         grid-template-columns: 100%;
         grid-template-rows: 15% 75%;
@@ -258,9 +260,13 @@ initial-scale=1.0">
       }
 
       .text-grid .typefont {
+        border-radius: 15px;
+        padding: 15px;
         text-align: left;
         font-size: 20px;
         color: white;
+        padding: 10px;
+        background-color: rgba(70, 38, 14, 0.75);
       }
 
 
@@ -271,9 +277,9 @@ initial-scale=1.0">
       .video-text {
         display: grid;
         position: absolute;
-        grid-template-columns: 100%;
+        grid-template-columns: 60% 40%;
         grid-template-rows: 5% 10% 70%;
-        width: 60%;
+        width: 100%;
         height: 90%;
         gap: 0px;
         top: 30px;
@@ -297,13 +303,10 @@ initial-scale=1.0">
       .video-grid .zapfino {
 
         display: block;
-        font-size: 65px;
-        margin-left: 60px;
+        font-size: 65px;      
         text-align: left;
         line-height: 2.75em;
-
         color: white;
-
       }
 
       .tv-grid {
@@ -314,9 +317,13 @@ initial-scale=1.0">
       }
 
       .video-grid .typefont {
-        font-size: 25px;
-        margin-left: 157px;
-        line-height: 42em;
+        font-size: 27px;
+        color: white;
+        background-color:rgba(70, 38, 14, 0.75);
+        padding: 15px;
+        margin-left: 25px;
+        line-height: 30em;
+        border-radius: 15px;
       }
 
       /*<!-- AI-assisted: TV slideshow (layout CSS and JavaScript arrows). Tool: Claude (Anthropic). Prompt: "make a slideshow of gifs in the TV screen with arrows that links to project pages". I wrote the TV structure and styling; Claude suggested the slide-switching code. -*/
@@ -329,7 +336,7 @@ initial-scale=1.0">
 
       .tv-screen {
         margin-left: 50px;
-        margin-top: 107px;
+        margin-top: 160px;
         width: 430px;
         height: 410px;
         position: relative;
@@ -337,6 +344,7 @@ initial-scale=1.0">
       }
 
       .tv-frame {
+        margin-top: 53px;
         pointer-events: none;
         position: relative;
         z-index: 2;
@@ -429,11 +437,22 @@ initial-scale=1.0">
       }
 
 
-      /* The here after is Sophia Cobers personal work without AI :)*/
+      /* The here after is Sophia Cober's personal work without AI :)*/
       .graphic {
         position: relative;
       }
+      .graphic-text-click {
+        position: absolute;
+        font-size: 13px;
+        top: 100px;
+        color: white;
+        background-color: rgba(70, 38, 14, 0.75);
+        padding: 15px;
+        margin-left: 35px;
+        line-height: 1em;
+        border-radius: 15px;
 
+      }
       .graphic-text {
         display: grid;
         position: absolute;
@@ -507,8 +526,9 @@ initial-scale=1.0">
         display: block;
         width: 100%;
         height: auto;
+        border-radius: 15px;
       }
-
+     
       .shelf-caption {
         position: absolute;
         top: 50%;
@@ -519,7 +539,7 @@ initial-scale=1.0">
         text-align: center;
         color: white;
         background: #46260e;
-        border-radius: 0px;
+        border-radius: 15px;
         z-index: 5;
         opacity: 0;
         pointer-events: none;
@@ -616,7 +636,7 @@ initial-scale=1.0">
         font-size: 25px;
         display: block;
         text-align: right;
-        margin-right: 20px;
+        margin-right: 300px;
         padding-top: 740px;
         line-height: 1.5em;
       }
@@ -768,13 +788,15 @@ initial-scale=1.0">
       <div class="video-text">
         <div class="video-num-grid">
           <h1 class="cinzel">
-            XII-XX-MMVII
+            XII-XX-MMVII <br> <span class="video-grid">
+            <span class="zapfino"> Videography</span>
+            </span>
           </h1>
 
         </div>
         <div class="video-grid">
-          <h1 class="zapfino">
-            Videography <br> <span class="typefont">Click on TV to see projects </span>
+         <h1>
+           <span class="typefont">Click on TV to see projects </span>
           </h1>
         </div>
 
@@ -801,8 +823,14 @@ initial-scale=1.0">
     <img class="border" src="border.png" alt="brown linocut style iris and lily of the valleys on a brown background" width="100%" height="auto">
 
     <div id="graphic" class="graphic">
-
+    
       <img src="graphic-background.png" alt="ducks sitting on the water with a brown overlay and background" width="100%" height="auto">
+     <div class="graphic-text-click">
+       <h1 class="typefont">
+          Click on the shelf to see projects
+       </h1>
+       
+      </div>
       <div class="graphic-text">
         <div class="graphic-num-grid">
           <h1 class="cinzel">
@@ -812,7 +840,7 @@ initial-scale=1.0">
         </div>
         <div class="graphic-grid">
           <h1 class="zapfino">
-            Graphic Design <br> <span class="typefont">^ Click on shelves to see projects </span>
+            Graphic Design <br> 
           </h1>
         </div>
 

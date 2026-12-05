@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="eng-CA">
+<html lang="en-CA">
   <head>
     <meta charset="UTF-8">
     <meta
@@ -15,14 +15,13 @@ initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Beau+Rivage&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Sekuya&display=swap" rel="stylesheet">
-  </head>
+  
   
   <style>
     body {
       width: 1200px;
-      margin-right: 120px;
-      margin-left: 120px;
-      padding: 10px;
+      margin: 0 auto;
+    
       background-color: black;
       font-size: 16px;
     }
@@ -31,15 +30,7 @@ initial-scale=1.0">
       font-family: "Zapfino", serif;
     }
 
-    .magazine {
-
-      font-family: "Sekuya", system-ui;
-      font-weight: 400;
-      font-style: normal;
-
-
-    }
-
+    .
     .typefont {
       font-family: "itc-american-typewriter", serif;
       font-weight: 500;
@@ -57,14 +48,14 @@ initial-scale=1.0">
       color:white;
     }
     a:link {
-      color:white;
+      color: white;
     }
      
     a:hover {
       color: darkGoldenRod;
     }
     a:active {
-      color:white;
+      color: white;
     }
     
     
@@ -108,11 +99,100 @@ initial-scale=1.0">
       width: 150px;
       background-color: #46260e;
     }
+    
+    .background {
+      position: relative;
+    
+      
+    }
+    
+    .background-container {
+      top: 0;
+      left: 100px;
+      right: 100px;
+      position: absolute;
+     display: grid;
+      height: 1300;
+      grid-template-columns: 100%; 
+        grid-template-rows: 25% 40% 35%;
+    }
+    .background-grid {
+      margin: 100px;
+      
+    }
+   .background-text {
+     padding-right: 100px;
+     padding-left: 100px;
+     padding-top: 120px;
+     text-align: center;
+    font-size: 77px;
+     color: white;
+     line-height: 0.8em;
+     
+      
+    }
+    .background-text .typefont {
+      font-size: 45px;
+      margin-right: 100px;
+      
+    }
+    
+    
+    
+    .background-video-frame {
+      
+      border: 5px solid #C9A84C;
+      border-radius: 10px;
+    }
+    .background-description-frame {
+      position: relative
+      
+    }
+    
+    .text-container {
+      position: absolute;
+      display: grid;
+      grid-template-columns: 30% 70%;
+      gap: 40px;
+      
+    }
+    .text-grid {
+       font-family: "itc-american-typewriter", serif;
+       color: white;
+      margin-top: 20px;
+      font-size: 25px;
+    }
+    .text-grid .typefont {
+      font-size: 40px;
+      line-height: 1em;
+      
+     
+     
+    }
+    .text-grid p {
+      margin-top: 50px;
+    }
+    .text-grid img {
+      margin-top: 50px;
+      
+    }
+    .project-details {
+      margin-top: 100px;
+       width: 100%;
+  text-align: center;
+  color: white;
+      
+    }
+    .project-details th {
+      font-size: 24px;
+    }
+    
   </style>
+    </head>
    <body>
 
     <nav>
-      <a href="index.html"> <img src="logo.png" alt="white linework crow inside of the letter S" ></a>
+      <a href="index.html"> <img src="logo.png" alt="white linework crow inside of the letter S"></a>
       <ul>
         <a href="index.html"><li>Home</li> </a>
          <a href="index.html"><li>About</li> </a>
@@ -127,6 +207,55 @@ initial-scale=1.0">
 
     </nav>
      
+     <div class="background">
+       <img src="muay-thai-background.png" alt="swans on a brown background with a linecut flower" width="100%" height="auto">
+       <div class="background-container">
+         
+         <div class="background-text">
+         <span class="zapfino">Not Alone</span> <br> <span class="typefont">A trailer</span>
+           
+         </div>
+          <div class="background-video-frame">
+            <a href=><img src="slide3.gif" width="100%" height="100%" alt="Beyond the Fight Muay Thai Title Card with opponets in a boxing ring"> 
+           </a>
+            
+         </div>
+              
+         <div class="background-description-frame">
+           <div class="text-container">
+             
+             <div class="text-grid">
+                <h1 class="typefont">
+             ^ Click to view
+              </h1>
+               <img src="Lamp1.png" width="100%">
+             </div>
+             <div class="text-grid">
+             <table class="project-details">
+  <tr>
+    <th>Context</th>
+    <th>Role</th>
+    <th>Tools Used</th>
+  </tr>
+  <tr>
+    <td>Film Remake</td>
+    <td>Microphone Operator<br> Actor <br> Sound Editor</td>
+    <td>Adobe Audition <br> Premiere Pro</td>
+  </tr>
+</table>
+               <p>
+                  Not Alone is a horror take on the classic christmas movie <i>Home Alone</i>. Our task was to create a trailer for a movie that we put into a different genre. My role was in sound design and I want to evoke the sense of unease after a normal beginning. The process of taking a song that plays throughout the movie and turning it into a distorted and dark theme helped evoke a sense of being watched.
+                 
+<br> As editor, I wanted the story to follow how people perceive Muay Thai. I opened with a training montage cut to the rhythm of the workouts, then led into the hidden side of the sport: the community and the personal skills it gives you.
+               </p>
+             </div>
+           </div>
+         
+           
+         </div>
+       </div>
+    
+        </div>  
      
   </body>
 </html>
