@@ -23,10 +23,11 @@ initial-scale=1.0">
         width: 1200px;
         margin: 0 auto;
         padding: 10px;
-        
+
         font-size: 16px;
       }
-
+p { 
+  font-family: "itc-american-typewriter", serif; }
       .zapfino {
         font-family: "Zapfino", serif;
       }
@@ -54,13 +55,16 @@ initial-scale=1.0">
 
       }
 
+      a:link {
+        color: white;
+      }
+
       a:visited {
         color: white;
       }
 
-      a:link {
-        color: white;
-      }
+
+
 
       a:hover {
         color: darkGoldenRod;
@@ -112,8 +116,8 @@ initial-scale=1.0">
       }
 
       nav img {
-        width: 150px;
-        height: 100%;
+        width: 200px;
+        height: 122px;
         background-color: #46260e;
       }
 
@@ -129,11 +133,7 @@ initial-scale=1.0">
         position: relative;
       }
 
-      .hero img {
-        width: 1200px;
-        height: 742.5px;
 
-      }
 
 
       .hero-typewriter-type {
@@ -202,7 +202,7 @@ initial-scale=1.0">
         font-size: 50px;
         height: 3px;
         line-height: 0.85em;
-        transform: scaleY(1.75)
+        transform: scaleY(1.75);
       }
 
       .hero-beside-grid .typefont {
@@ -219,7 +219,7 @@ initial-scale=1.0">
 
       .about-text {
         display: grid;
-        
+
         position: absolute;
         grid-template-columns: 100%;
         grid-template-rows: 15% 75%;
@@ -261,7 +261,7 @@ initial-scale=1.0">
 
       .text-grid .typefont {
         border-radius: 15px;
-        padding: 15px;
+       
         text-align: left;
         font-size: 20px;
         color: white;
@@ -303,7 +303,7 @@ initial-scale=1.0">
       .video-grid .zapfino {
 
         display: block;
-        font-size: 65px;      
+        font-size: 65px;
         text-align: left;
         line-height: 2.75em;
         color: white;
@@ -319,7 +319,7 @@ initial-scale=1.0">
       .video-grid .typefont {
         font-size: 27px;
         color: white;
-        background-color:rgba(70, 38, 14, 0.75);
+        background-color: rgba(70, 38, 14, 0.75);
         padding: 15px;
         margin-left: 25px;
         line-height: 30em;
@@ -441,6 +441,7 @@ initial-scale=1.0">
       .graphic {
         position: relative;
       }
+
       .graphic-text-click {
         position: absolute;
         font-size: 13px;
@@ -453,6 +454,7 @@ initial-scale=1.0">
         border-radius: 15px;
 
       }
+
       .graphic-text {
         display: grid;
         position: absolute;
@@ -477,9 +479,9 @@ initial-scale=1.0">
       }
 
       .graphic-grid .zapfino {
-
+       
         display: block;
-        font-size: 50px;
+        font-size: 55px;
         margin-right: 60px;
         text-align: right;
         line-height: 2.75em;
@@ -528,7 +530,7 @@ initial-scale=1.0">
         height: auto;
         border-radius: 15px;
       }
-     
+
       .shelf-caption {
         position: absolute;
         top: 50%;
@@ -632,14 +634,6 @@ initial-scale=1.0">
         border-radius: 15px;
       }
 
-      .graphic-grid .typefont {
-        font-size: 25px;
-        display: block;
-        text-align: right;
-        margin-right: 300px;
-        padding-top: 740px;
-        line-height: 1.5em;
-      }
 
       .contact {
         position: relative;
@@ -700,21 +694,19 @@ initial-scale=1.0">
         margin-top: -10px;
         padding: 10px;
       }
-      
-      
     </style>
   </head>
 
   <body>
 
     <nav>
-      <a href="#hero"> <img src="logo.png" alt="white linework crow inside of the letter S"></a>
+      <a href="#hero"> <img src="logo.png" width="200px" height="122px" alt="white linework crow inside of the letter S"></a>
       <ul>
         <li><a href="#hero">Home</a></li>
         <li> <a href="#about">About</a></li>
         <li> <a href="#video">Videography</a></li>
-        <li> <a href="#graphic" color="white">Graphic Design</a></li>
-        <li><a href="#contact" color="white">Contact</a></li>
+        <li> <a href="#graphic">Graphic Design</a></li>
+        <li><a href="#contact">Contact</a></li>
 
 
         <li id="LinkedIn"><a href="https://www.linkedin.com/in/sophiacober1347/">LinkedIn
@@ -724,7 +716,7 @@ initial-scale=1.0">
     </nav>
 
     <div id="hero" class="hero">
-      <img src="hero-background.png" alt="vectorized antique typewriter with paper coming out of it with the words Sophia Cober in cursive on a weathered paper background">
+      <img src="hero-background.png" width="1200px" height="743px" alt="vectorized antique typewriter with paper coming out of it with the words Sophia Cober in cursive on a weathered paper background">
       <div class="hero-typewriter-type">
 
         <div class="grid-typewriter">
@@ -733,9 +725,9 @@ initial-scale=1.0">
       </div>
       <div class="hero-beside-type">
         <div class="hero-beside-grid">
-          <h1><span class="zapfino"> "Perseverant</span>
+          <h2><span class="zapfino"> "Perseverant</span>
             <br> <span class="magazine"> Story </span> <br> <span class="typefont"> Teller" </span>
-          </h1>
+          </h2>
         </div>
       </div>
     </div>
@@ -756,11 +748,11 @@ initial-scale=1.0">
 
 
           <div class="author-grid">
-            <h1>
+            <h2>
               <span class="cinzel"> XII-XX-MMVII </span> <br>
               <span class="zapfino">The Author</span>
-            </h1>
-            <!--About-->
+            </h2>
+           
           </div>
 
           <div class="text-grid">
@@ -787,25 +779,25 @@ initial-scale=1.0">
       <img src="video-background.png" alt="crow silhouette in a tree in a brown background" width="100%" height="auto">
       <div class="video-text">
         <div class="video-num-grid">
-          <h1 class="cinzel">
+          <h2 class="cinzel">
             XII-XX-MMVII <br> <span class="video-grid">
-            <span class="zapfino"> Videography</span>
+              <span class="zapfino"> Videography</span>
             </span>
-          </h1>
+          </h2>
 
         </div>
         <div class="video-grid">
-         <h1>
-           <span class="typefont">Click on TV to see projects </span>
-          </h1>
+          <h3>
+            <span class="typefont">Click on TV to see projects </span>
+          </h3>
         </div>
 
-        <!-- AI-assisted: TV slideshow (layout CSS and JavaScript arrows). Tool: Claude (Anthropic). Prompt: "make a slideshow of gifs in the TV screen with arrows that links to project pages". I wrote the TV structure and styling; Claude suggested the slide-switching code. -->
+        <!--AI-assisted: TV slideshow (layout CSS and JavaScript arrows). Tool: Claude (Anthropic). Prompt: "make a slideshow of gifs in the TV screen with arrows that links to project pages". I wrote the TV structure and styling; Claude suggested the slide-switching code.-->
         <div class="tv-grid">
           <div class="tv-screen">
-            <a class="slide active" href="muay-thai.html"><img src="slide1.gif" width="100%" height="100%" alt="Beyond the Fight Muay Thai Title Card with opponets in a boxing ring"> <span class="slide-caption"><span class="cinzel">Beyond the Fight Documentary</span><br font-size="18px" class="typefont">Click to watch</span> </span> </a>
-            <a class="slide" href="athletic-promotion.html"><img src="slide2.gif" width="100%" height="100%" alt="Bag picked up with title card saying Gear up Game on"> <span class="slide-caption"><span class="cinzel">Highschool Athletic Promotion</span> <br font-size="18px" class="typefont">Click to watch</span> </span></a>
-            <a class="slide" href="not-alone.html"><img src="slide3.gif" width="100%" height="100%" alt="Paint can swinging with the Title Card Not Alone"> <span class="slide-caption"> <span class="cinzel">Not Alone Trailer</span><br font-size="18px" class="typefont">Click to watch</span></span></a>
+            <a class="slide active" href="muay-thai.html"><img src="slide1.gif" width="100%" height="100%" alt="Beyond the Fight Muay Thai Title Card with opponents in a boxing ring"> <span class="slide-caption"><span class="cinzel">Beyond the Fight Documentary</span><br>Click to watch</span> </a>
+            <a class="slide" href="in-progress.html"><img src="slide2.gif" width="100%" height="100%" alt="Bag picked up with title card saying Gear up Game on"> <span class="slide-caption"><span class="cinzel">High School Athletic Promotion</span> <br>Click to watch</span> </a>
+            <a class="slide" href="in-progress.html"><img src="slide3.gif" width="100%" height="100%" alt="Paint can swinging with the Title Card Not Alone"> <span class="slide-caption"> <span class="cinzel">Not Alone Trailer</span><br>Click to watch</span></a>
           </div>
 
           <img class="tv-frame" alt="old-fashioned bunny ear tv console vectorized" src="tv1.png" width="97%" height="auto">
@@ -823,25 +815,25 @@ initial-scale=1.0">
     <img class="border" src="border.png" alt="brown linocut style iris and lily of the valleys on a brown background" width="100%" height="auto">
 
     <div id="graphic" class="graphic">
-    
+
       <img src="graphic-background.png" alt="ducks sitting on the water with a brown overlay and background" width="100%" height="auto">
-     <div class="graphic-text-click">
-       <h1 class="typefont">
+      <div class="graphic-text-click">
+        <h1 class="typefont">
           Click on the shelf to see projects
-       </h1>
-       
+        </h1>
+
       </div>
       <div class="graphic-text">
         <div class="graphic-num-grid">
-          <h1 class="cinzel">
+          <h2 class="cinzel">
             XII-XX-MMVII
-          </h1>
+          </h2>
 
         </div>
         <div class="graphic-grid">
-          <h1 class="zapfino">
-            Graphic Design <br> 
-          </h1>
+          <h2 class="zapfino">
+            Graphic Design <br>
+          </h2>
         </div>
 
         <div class="shelf-wrap">
@@ -865,7 +857,7 @@ initial-scale=1.0">
             </div>
 
             <div class="shelf2">
-              <a href="web-redesign.html"> <img src="shelf2.png" alt="resdeign screenshot" width="100%" height="auto">
+              <a href="in-progress.html"> <img src="shelf2.png" alt="redesign screenshot" width="100%" height="auto">
 
                 <span class="shelf-caption">
 
@@ -874,12 +866,12 @@ initial-scale=1.0">
 
               </a>
               <div class="shelf-preview">
-                <img src="shelf2-cover.jpg" alt="website front page screenshot" height="auto">
+                <img src="in-progress.html" alt="website front page screenshot" height="auto">
               </div>
             </div>
 
             <div class="shelf3">
-              <a href="hallway-posters.html">
+              <a href="in-progress.html">
                 <img src="shelf3.png" alt="poster screenshot" width="100%" height="auto">
 
                 <span class="shelf-caption">
@@ -910,9 +902,9 @@ initial-scale=1.0">
           </h1>
         </div>
         <div class="contact-grid">
-          <h1 class="typefont">
+          <h2 class="typefont">
             <span id="three"> Let's connect: </span> <br> <span id="four"> <a href="mailto:scober@uwaterloo.ca">scober@uwaterloo.ca</a></span>
-          </h1>
+          </h2>
 
         </div>
 
@@ -922,9 +914,9 @@ initial-scale=1.0">
 
     <footer>
 
-      <h6>
+      <p>
         ©2026 Sophia Cober. All rights reserved.
-      </h6>
+      </p>
     </footer>
 
 
